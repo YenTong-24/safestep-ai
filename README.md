@@ -1,5 +1,3 @@
-# safestep-ai
-Building AI course project
 # SafeStep – AI Fall Risk Alert for Elderly People Living at Home
 
 Building AI course project
